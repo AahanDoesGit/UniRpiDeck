@@ -54,4 +54,5 @@ python3 main.py
 | Wave | Hue wave using selected color |
 | Breathing | Pulse using selected color |
 
-Requires [`rpi-keyboard-config`](https://github.com/your-link) on the Pi (falls back to CLI if the library is unavailable).
+Requires `rpi-keyboard-config` on the Pi (falls back to CLI if not available).
+📖 Official LED command reference: [Raspberry Pi Keyboard — Advanced LED control](https://www.raspberrypi.com/documentation/computers/keyboard-computers.html#advanced-led)
